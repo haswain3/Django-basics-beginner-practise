@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+   
+    <style>
+        /* Base Reset & Variables */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0a192f; /* Deep Navy Blue */
+            color: #e6f1ff; /* Off-white for crisp readability */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            padding-bottom: 40px;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #112240; /* Dark Blue Accent */
+            padding: 20px 10px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: #f5c518; /* Gold */
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 15px;
+            padding: 5px 10px;
+            transition: all 0.3s ease;
+            border-bottom: 2px solid transparent;
+        }
+
+        nav a:hover {
+            color: #fff;
+            border-bottom: 2px solid #f5c518;
+        }
+
+        /* Main Content Layout Container */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #f5c518; /* Gold */
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #8892b0; /* Soft muted blue-grey for secondary text */
+            margin-bottom: 30px;
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        /* Image Styling */
+        .featured-img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 8px; /* Smooth rounded corners */
+            border: 2px solid #112240;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .featured-img:hover {
+            transform: scale(1.02); /* Subtle pop on hover */
+        }
+    </style>
+
+    {% load static %}
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <nav>
+        <a href="{% url 'about' %}">About Us</a>
+        <a href="{% url 'contact' %}">Contact Us</a>
+        <a href="{% url 'services' %}">Our Services</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <h1>Welcome to MtaaniStore</h1>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti qui quam quas sequi quaerat quisquam, corporis enim illum facilis cum sint, nam perferendis. Totam consectetur minima placeat, ea ullam perspiciatis! Nobis nesciunt consequatur repellat voluptatum debitis eligendi fuga reprehenderit, fugit, accusantium officia enim beatae illo et delectus repudiandae, voluptate rem ex recusandae earum modi deserunt adipisci eius voluptates.</p>
+
+        <img src="{% static 'images/brown.jpg' %}" alt="Featured Item" class="featured-img">
+    
+    </main>
+</body>
+</html>

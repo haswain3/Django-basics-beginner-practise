@@ -1,0 +1,18 @@
+h1{ 
+
+    text-align: center;
+}
+
+img{
+
+    height: 300px;
+    width: 450px;
+}
+  
+div{
+    display: flex;
+    padding-left: 10px;
+}
+
+
+
